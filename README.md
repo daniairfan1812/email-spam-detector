@@ -25,6 +25,12 @@ This project builds and compares multiple machine learning classifiers to detect
 - Best model automatically selected and saved with `pickle`
 - Interactive **Streamlit GUI** for live spam detection with confidence score
 
+## 📸 Demo
+
+| Ham Detection | Spam Detection |
+|---|---|
+| ![Ham example](screenshots/demo_1.png) | ![Spam example](screenshots/demo_2.png) |
+
 ## 📊 Results
 
 | Model | Accuracy | Precision | Recall | F1 Score |
